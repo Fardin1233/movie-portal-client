@@ -22,7 +22,7 @@ export default function Foter() {
     <p className='text-lg font-medium '>
      Movie Portal Industries Ltd.
       <br />
-      Providing reliable tech since 2024
+      Providing reliable tech since 2025
     </p>
   </aside>
     <h6 className="text-2xl font-semibold ">Services</h6>
